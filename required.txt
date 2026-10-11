@@ -1,0 +1,15 @@
+opencv-python
+pandas
+numpy
+seaborn
+matplotlib
+scikit-learn
+imblearn
+plotly
+rembg
+pillow
+streamlit
+setuptools
+onnxruntime
+python-dotenv
+requests
