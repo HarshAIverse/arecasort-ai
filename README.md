@@ -7,7 +7,6 @@
 [![GitHub stars](https://img.shields.io/github/stars/HarshAIverse/Arecaverse-main)](https://github.com/HarshAIverse/Arecaverse-main/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/HarshAIverse/Arecaverse-main)](https://github.com/HarshAIverse/Arecaverse-main/network)
 [![GitHub issues](https://img.shields.io/github/issues/HarshAIverse/Arecaverse-main)](https://github.com/HarshAIverse/Arecaverse-main/issues)
-[![GitHub license](https://img.shields.io/github/license/HarshAIverse/Arecaverse-main)](https://github.com/HarshAIverse/Arecaverse-main/blob/main/LICENSE)
 
 </div>
 
@@ -234,9 +233,6 @@ After careful researching, understood that, when I preprocessed images with many
 
 ## 🎯 Key Objective
 Identifying three qualities of areca nuts.
-
-## 🛠️ License 
-[Apache License 2.0](https://github.com/HarshAIverse/Arecaverse-main/blob/main/LICENSE)
 
 ## References
 1. Image Processing in OpenCV
