@@ -1,13 +1,9 @@
+
 # 🌴 ArecaSort AI
 
 ### *Teaching a machine to sort areca nuts the way a farmer's eyes do.*
 
 **From a farmer's backyard in Karnataka to a trained vision model, built from scratch with a phone camera.**
-
-[![Stars](https://img.shields.io/github/stars/HarshAIverse/ArecaSort-AI?style=for-the-badge&color=10b981)](https://github.com/HarshAIverse/ArecaSort-AI/stargazers)
-[![Forks](https://img.shields.io/github/forks/HarshAIverse/ArecaSort-AI?style=for-the-badge&color=10b981)](https://github.com/HarshAIverse/ArecaSort-AI/network)
-[![Issues](https://img.shields.io/github/issues/HarshAIverse/ArecaSort-AI?style=for-the-badge&color=10b981)](https://github.com/HarshAIverse/ArecaSort-AI/issues)
-
 *"Smarter Sorting, Better Quality, Zero Manual Intervention."*
 
 ![ArecaSort AI](https://github.com/user-attachments/assets/45d34d8e-4ce4-4016-8bdb-deec2ba352ec)
@@ -70,12 +66,6 @@ flowchart LR
 ```
 
 **Key objective:** identify the three quality grades of areca nut from a single image, served through a Streamlit app.
-
-### 🎬 Demo
-
-https://github.com/user-attachments/assets/d2e7abeb-9f66-412c-a0fd-67628bf5b25f
-
-https://github.com/user-attachments/assets/23880484-78c3-45e9-84fa-61c84e819cfa
 
 ---
 
@@ -248,3 +238,4 @@ That is exactly why grade 2 was always right and grade 3 collapsed into grade 1.
 *ArecaSort AI: Machine Learning & Vision Suite for Agricultural Grading*
 
 **🌴 Built for the farmers who've been sorting by hand for generations. 🌴**
+
