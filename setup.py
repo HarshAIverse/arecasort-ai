@@ -7,6 +7,7 @@ setup(
     author_email="harshalsuryavanshi1106@gmail.com",
     description="ArecaSort AI: An AI-Powered Automated Areca Nut Quality Grading and Sorting System",
     url="https://github.com/HarshAIverse/ArecaSort-AI",
+    license="MIT",
     packages=find_packages(),
     install_requires=[
         "opencv-python",

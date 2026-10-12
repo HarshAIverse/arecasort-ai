@@ -6,13 +6,15 @@
 **From a farmer's backyard in Karnataka to a trained vision model, built from scratch with a phone camera.**
 *"Smarter Sorting, Better Quality, Zero Manual Intervention."*
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-emerald.svg)](LICENSE)
+
 ![ArecaSort AI](https://github.com/user-attachments/assets/45d34d8e-4ce4-4016-8bdb-deec2ba352ec)
 
 ---
 
 ## 🧭 Jump to
 
-[The Problem](#-the-problem-nobody-built-a-machine-for) · [The Math](#-the-math-that-started-this) · [How It Works](#-how-it-works) · [Run It](#️-run-it-in-5-steps) · [Dataset](#-a-dataset-that-didnt-exist) · [Build Log](#-the-build-log-everything-that-failed) · [Lessons](#-what-the-failures-taught-me) · [Roadmap](#-roadmap)
+[The Problem](#-the-problem-nobody-built-a-machine-for) · [The Math](#-the-math-that-started-this) · [How It Works](#-how-it-works) · [Run It](#️-run-it-in-5-steps) · [Dataset](#-a-dataset-that-didnt-exist) · [Build Log](#-the-build-log-everything-that-failed) · [Lessons](#-what-the-failures-taught-me) · [Roadmap](#-roadmap) · [License](#-license)
 
 ---
 
@@ -228,6 +230,12 @@ That is exactly why grade 2 was always right and grade 3 collapsed into grade 1.
 ## 📚 References
 
 [OpenCV Image Processing](https://docs.opencv.org/4.x/d2/d96/tutorial_py_table_of_contents_imgproc.html) · [Preprocessing Guide](https://medium.com/@maahip1304/the-complete-guide-to-image-preprocessing-techniques-in-python-dca30804550c) · [Basic Image Ops](https://docs.opencv.org/4.x/d3/df2/tutorial_py_basic_ops.html) · [CLAHE](https://docs.opencv.org/4.x/d5/daf/tutorial_py_histogram_equalization.html) · [Sharpening](https://medium.com/@sajjadhadi/mastering-opencv2-in-15-days-day-3-image-filtering-and-enhancement-ae1095f09aa5) · [GII Market Report](https://www.giiresearch.com/report/moi1440108-areca-nuts-market-share-analysis-industry-trends.html) · [IndexBox India Report](https://www.indexbox.io/store/india-areca-nuts-market-report-analysis-and-forecast-to-2020/) · [Perplexity](https://www.perplexity.ai/search/take-source-from-internet-and-u8Yt5A1qTmKcag1nGY9K3g)
+
+---
+
+## 📄 License
+
+This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
 
 ---
 
