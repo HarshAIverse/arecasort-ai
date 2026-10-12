@@ -22,7 +22,7 @@ load_dotenv()
 
 # Set Streamlit page layout
 st.set_page_config(
-    page_title="Arecaverse | AI Arecanut Quality Classification",
+    page_title="ArecaVision | AI Arecanut Quality Classification",
     page_icon="🌴",
     layout="wide",
     initial_sidebar_state="expanded"
@@ -262,7 +262,7 @@ st.markdown(
         <div style="display: flex; align-items: center;">
             {logo_img_tag}
             <div>
-                <h1 class="brand-title">Arecaverse</h1>
+                <h1 class="brand-title">ArecaVision</h1>
                 <p class="brand-subtitle">AI-Powered Arecanut Quality Classification & Smart Farming Suite</p>
             </div>
         </div>
@@ -278,9 +278,9 @@ st.markdown(
 
 # Sidebar with Project Info & Settings
 with st.sidebar:
-    st.markdown("### 🌴 About Arecaverse")
+    st.markdown("### 🌴 About ArecaVision")
     st.write(
-        "**Arecaverse** is an intelligent computer-vision application engineered by "
+        "**ArecaVision** is an intelligent computer-vision application engineered by "
         "**Harshal Suryavanshi** for automated quality grading of arecanuts (betel nuts) "
         "to assist farmers, cooperatives, and APMC traders."
     )
@@ -507,11 +507,11 @@ with col_side:
 st.markdown(
     f"""
     <div class="custom-footer">
-        <p>© 2025-2026 <b>Arecaverse</b> • Developed & Maintained by <b>Harshal Suryavanshi</b> (<b>HarshAIverse</b>)</p>
+        <p>© 2025-2026 <b>ArecaVision</b> • Developed & Maintained by <b>Harshal Suryavanshi</b> (<b>HarshAIverse</b>)</p>
         <p>
             <a href="https://github.com/HarshAIverse" target="_blank">GitHub Profile</a> • 
             <a href="mailto:harshalsuryavanshi1106@gmail.com">Contact Developer</a> • 
-            <a href="https://github.com/HarshAIverse/Arecaverse-main" target="_blank">Repository Source</a>
+            <a href="https://github.com/HarshAIverse/ArecaVision" target="_blank">Repository Source</a>
         </p>
     </div>
     """,
