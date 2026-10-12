@@ -709,24 +709,25 @@ with col_workspace:
             steps = st.session_state.steps
             step_keys = list(steps.keys())
             
-            gallery_cols = st.columns(3)
-            descriptions = [
-                "Isolates the nut body from surrounding table/surface noise.",
-                "Normalizes kernel dimensions to a standardized 128×128 geometry.",
-                "Collapses chromatic layers into pure luminance intensities.",
-                "Amplifies subtle kernel ridges, cracks, and rot spots.",
-                "Sharpening filter enhances boundary transitions and fissures.",
-                "Computes directional derivatives (G = √(Gx² + Gy²)) for classification."
-            ]
+            step_descriptions = {
+                "Original Image": "Raw sensor feed capture before transformation.",
+                "Background Removed": "Isolates the nut body from surrounding surface noise.",
+                "Resized Image (128x128)": "Normalizes kernel dimensions to a standardized 128×128 geometry.",
+                "Grayscale Image": "Collapses chromatic layers into pure luminance intensities.",
+                "CLAHE Enhanced Image": "Amplifies subtle kernel ridges, cracks, and rot spots.",
+                "Sharpened Image": "High-pass filter enhances boundary transitions and fissures.",
+                "Sobel Gradient Magnitude": "Computes directional derivatives (G = √(Gx² + Gy²)) for classification."
+            }
 
             for idx, key in enumerate(step_keys):
+                desc_text = step_descriptions.get(key, "Computer vision tensor transformation.")
                 with gallery_cols[idx % 3]:
                     st.markdown(
                         f"""
                         <div class="step-gallery-card">
                             <span class="step-tag">STAGE 0{idx+1}</span>
                             <div style="font-size: 0.88rem; font-weight: 700; color: #f1f5f9; margin-bottom: 4px;">{key}</div>
-                            <div style="font-size: 0.74rem; color: #94a3b8; margin-bottom: 8px;">{descriptions[idx]}</div>
+                            <div style="font-size: 0.74rem; color: #94a3b8; margin-bottom: 8px;">{desc_text}</div>
                         </div>
                         """,
                         unsafe_allow_html=True
