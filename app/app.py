@@ -719,20 +719,24 @@ with col_workspace:
                 "Sobel Gradient Magnitude": "Computes directional derivatives (G = √(Gx² + Gy²)) for classification."
             }
 
-            for idx, key in enumerate(step_keys):
-                desc_text = step_descriptions.get(key, "Computer vision tensor transformation.")
-                with gallery_cols[idx % 3]:
-                    st.markdown(
-                        f"""
-                        <div class="step-gallery-card">
-                            <span class="step-tag">STAGE 0{idx+1}</span>
-                            <div style="font-size: 0.88rem; font-weight: 700; color: #f1f5f9; margin-bottom: 4px;">{key}</div>
-                            <div style="font-size: 0.74rem; color: #94a3b8; margin-bottom: 8px;">{desc_text}</div>
-                        </div>
-                        """,
-                        unsafe_allow_html=True
-                    )
-                    st.image(steps[key], use_container_width=True)
+            for i in range(0, len(step_keys), 3):
+                chunk = step_keys[i:i + 3]
+                cols = st.columns(3)
+                for c_idx, key in enumerate(chunk):
+                    idx = i + c_idx
+                    desc_text = step_descriptions.get(key, "Computer vision tensor transformation.")
+                    with cols[c_idx]:
+                        st.markdown(
+                            f"""
+                            <div class="step-gallery-card">
+                                <span class="step-tag">STAGE 0{idx+1}</span>
+                                <div style="font-size: 0.88rem; font-weight: 700; color: #f1f5f9; margin-bottom: 4px;">{key}</div>
+                                <div style="font-size: 0.74rem; color: #94a3b8; margin-bottom: 8px;">{desc_text}</div>
+                            </div>
+                            """,
+                            unsafe_allow_html=True
+                        )
+                        st.image(steps[key], use_container_width=True)
 
             # Quality Classification Action
             st.markdown("---")
