@@ -1,12 +1,12 @@
 from setuptools import setup, find_packages
 
 setup(
-    name="arecavision",
+    name="arecasort-ai",
     version="1.0.0",
     author="Harshal Suryavanshi",
     author_email="harshalsuryavanshi1106@gmail.com",
-    description="Arecanut Quality Processing and Classification using Machine Learning and Computer Vision",
-    url="https://github.com/HarshAIverse/ArecaVision",
+    description="ArecaSort AI: An AI-Powered Automated Areca Nut Quality Grading and Sorting System",
+    url="https://github.com/HarshAIverse/ArecaSort-AI",
     packages=find_packages(),
     install_requires=[
         "opencv-python",

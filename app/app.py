@@ -22,7 +22,7 @@ load_dotenv()
 
 # Page configuration
 st.set_page_config(
-    page_title="ArecaVision | AI Arecanut Quality Intelligence",
+    page_title="ArecaSort AI | Quality Grading & Sorting System",
     page_icon="🌴",
     layout="wide",
     initial_sidebar_state="collapsed"
@@ -38,7 +38,7 @@ def get_base64_image(image_path):
 logo_path = os.path.join(current_dir, "arecanut-logo.png")
 logo_base64 = get_base64_image(logo_path)
 logo_img_tag = (
-    f'<img src="data:image/png;base64,{logo_base64}" class="brand-logo-img" alt="ArecaVision Logo">'
+    f'<img src="data:image/png;base64,{logo_base64}" class="brand-logo-img" alt="ArecaSort AI Logo">'
     if logo_base64 else '<span style="font-size: 2.2rem; margin-right: 12px;">🌴</span>'
 )
 
@@ -560,9 +560,12 @@ st.markdown(
         <div class="brand-left">
             {logo_img_tag}
             <div>
-                <h1 class="brand-title-text">ArecaVision</h1>
+                <h1 class="brand-title-text">ArecaSort AI</h1>
                 <p class="brand-tagline">
-                    <span><span class="status-dot"></span>Computer Vision & Machine Learning Arecanut Grading System</span>
+                    <span><span class="status-dot"></span>An AI-Powered Automated Areca Nut Quality Grading and Sorting System</span>
+                </p>
+                <p style="margin: 3px 0 0 0; font-size: 0.85rem; color: #34d399; font-weight: 600; letter-spacing: 0.2px;">
+                    “Smarter Sorting, Better Quality, Zero Manual Intervention.”
                 </p>
             </div>
         </div>
@@ -570,7 +573,7 @@ st.markdown(
             <div class="author-pill">
                 👨‍💻 Engineered by Harshal Suryavanshi (@HarshAIverse)
             </div>
-            <a href="https://github.com/HarshAIverse/ArecaVision" target="_blank" style="text-decoration: none;">
+            <a href="https://github.com/HarshAIverse/ArecaSort-AI" target="_blank" style="text-decoration: none;">
                 <button style="background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.15); color: #cbd5e1; padding: 7px 14px; border-radius: 8px; font-size: 0.82rem; cursor: pointer; font-weight: 600;">
                     ⭐ GitHub Source
                 </button>
@@ -924,11 +927,11 @@ with col_telemetry:
 st.markdown(
     """
     <div class="ultra-footer">
-        <p>© 2025-2026 <b>ArecaVision</b> • Architected by <b>Harshal Suryavanshi</b> (<b>HarshAIverse</b>)</p>
+        <p>© 2025-2026 <b>ArecaSort AI</b> • Architected by <b>Harshal Suryavanshi</b> (<b>HarshAIverse</b>)</p>
         <p style="font-size: 0.82rem; margin-top: 4px;">
             <a href="https://github.com/HarshAIverse" target="_blank">GitHub Profile</a> • 
             <a href="mailto:harshalsuryavanshi1106@gmail.com">harshalsuryavanshi1106@gmail.com</a> • 
-            <a href="https://github.com/HarshAIverse/ArecaVision" target="_blank">ArecaVision Repository</a>
+            <a href="https://github.com/HarshAIverse/ArecaSort-AI" target="_blank">ArecaSort AI Repository</a>
         </p>
     </div>
     """,
